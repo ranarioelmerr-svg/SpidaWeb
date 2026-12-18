@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Favorite Place - Tagaytay City</title>
+<link rel="stylesheet" href="t-style.css">
+</head>
+<body>
+
+<!-- header -->
+<div class="header" id="top">
+  <div class="logo">&#127755; TAGAYTAY</div>
+  <div class="site-title">My Favorite Place: Tagaytay City</div>
+  <div class="subtitle">Cool breeze and a view of Taal Volcano</div>
+</div>
+
+<!-- nav menu -->
+<div class="navbar">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- home -->
+<div class="content" id="home">
+  <h2>Home</h2>
+  <p>Tagaytay is a city in Cavite known for its cool weather and its view of Taal Lake and Taal Volcano.</p>
+  <img class="featured" src="images/t-featured.jpg" alt="Featured view of Tagaytay">
+  <p><b>Welcome!</b> Thanks for visiting my website. Hope you enjoy reading about Tagaytay, my favorite place.</p>
+</div>
+
+<!-- about -->
+<div class="content" id="about">
+  <h2>About</h2>
+  <p><b>Location:</b> Tagaytay is in the province of Cavite, around 60 km south of Manila. It sits on a ridge high above sea level, so the weather is cooler than in the lowlands.</p>
+  <p><b>History:</b> Tagaytay used to be part of nearby towns before it became a chartered city in 1938. Over time it grew into a popular getaway because of its cool climate and its view of Taal Volcano.</p>
+  <p><b>Why I like it:</b> I like the fresh air and the view of the volcano. I also enjoy the food, especially bulalo, and the viewpoints and the ferris wheel. It's a good place to relax with family and friends.</p>
+</div>
+
+<!-- gallery -->
+<div class="content" id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div class="gallery-item"><img src="images/t-taal-volcano.jpg" alt="Taal Volcano View"><div class="caption">Taal Volcano View</div></div>
+    <div class="gallery-item"><img src="images/t-ferris-wheel.jpg" alt="Ferris Wheel"><div class="caption">Ferris Wheel</div></div>
+    <div class="gallery-item"><img src="images/t-taal-lake.jpg" alt="Taal Lake from Above"><div class="caption">Taal Lake from Above</div></div>
+    <div class="gallery-item"><img src="images/t-our-lady-of-lourdes.jpg" alt="Our Lady of Lourdes Parish"><div class="caption">Our Lady of Lourdes Parish</div></div>
+    <div class="gallery-item"><img src="images/t-church.jpg" alt="Church"><div class="caption">Church</div></div>
+    <div class="gallery-item"><img src="images/t-bulalo.svg" alt="Bulalo"><div class="caption">Bulalo</div></div>
+  </div>
+</div>
+
+<!-- contact -->
+<div class="content" id="contact">
+  <h2>Contact</h2>
+  <div class="form-box">
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Type your message here"></textarea>
+
+      <button type="submit" class="btn submit">Submit</button>
+      <button type="reset" class="btn reset">Reset</button>
+    </form>
+  </div>
+</div>
+
+<!-- footer -->
+<div class="footer">
+  <div>Garado, John Dave D.</div>
+  <div>BSCS / 1CS-B</div>
+  <div>&copy; <span id="year">2026</span> Garado, John Dave D. All rights reserved.</div>
+</div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
